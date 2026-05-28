@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Campus</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Smart Campus</h1>
+<nav>
+<a href="#features">Features</a>
+<a href="#login">Login</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>AI Powered Smart Campus</h2>
+<p>Manage students, attendance, assignments and campus life digitally.</p>
+<button onclick="scrollLogin()">Student Login</button>
+</section>
+
+<section id="features">
+
+<h2>Platform Features</h2>
+
+<div class="feature-grid">
+
+<div class="card">
+<h3>QR Attendance</h3>
+<p>Students scan QR to mark attendance instantly.</p>
+</div>
+
+<div class="card">
+<h3>Digital Notices</h3>
+<p>College announcements delivered instantly.</p>
+</div>
+
+<div class="card">
+<h3>Assignments</h3>
+<p>Upload and track assignment submissions.</p>
+</div>
+
+<div class="card">
+<h3>Campus Events</h3>
+<p>Participate and register for college events.</p>
+</div>
+
+<div class="card">
+<h3>Complaint System</h3>
+<p>Submit complaints to administration.</p>
+</div>
+
+</div>
+</section>
+
+<section id="login">
+
+<h2>Student Login</h2>
+
+<div class="login-box">
+
+<input type="text" id="id" placeholder="Student ID">
+
+<input type="password" id="pass" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p id="msg"></p>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Smart Campus | Hackathon Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
