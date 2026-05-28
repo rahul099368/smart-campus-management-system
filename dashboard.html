@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<aside class="sidebar">
+
+<h2>Student Panel</h2>
+
+<ul>
+
+<li onclick="show('home')">Dashboard</li>
+<li onclick="show('attendance')">Attendance</li>
+<li onclick="show('assignment')">Assignments</li>
+<li onclick="show('events')">Events</li>
+<li onclick="show('complaint')">Complaints</li>
+<li onclick="logout()">Logout</li>
+
+</ul>
+
+</aside>
+
+<main>
+
+<section id="home" class="panel">
+
+<h2>Performance Growth</h2>
+
+<canvas id="chart"></canvas>
+
+</section>
+
+<section id="attendance" class="panel hidden">
+
+<h2>QR Attendance</h2>
+
+<button onclick="markAttendance()">Scan QR</button>
+
+<p id="attendMsg"></p>
+
+</section>
+
+<section id="assignment" class="panel hidden">
+
+<h2>Upload Assignment</h2>
+
+<input type="file">
+
+<button>Submit</button>
+
+</section>
+
+<section id="events" class="panel hidden">
+
+<h2>Campus Events</h2>
+
+<div class="card">
+
+<p>Hackathon 2026</p>
+
+<button>Register</button>
+
+</div>
+
+</section>
+
+<section id="complaint" class="panel hidden">
+
+<h2>Submit Complaint</h2>
+
+<textarea placeholder="Describe your issue"></textarea>
+
+<button onclick="submitComplaint()">Submit</button>
+
+<p id="complaintMsg"></p>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
